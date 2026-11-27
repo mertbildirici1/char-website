@@ -1,0 +1,9 @@
+{
+  "name": "char-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Charlotte Lichtenstein personal website",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
